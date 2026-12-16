@@ -1,5 +1,9 @@
 /* Colours and fonts come from src/carnival/theme.ts via applyTheme(). */
 
+:root {
+  color-scheme: dark;
+}
+
 * {
   box-sizing: border-box;
 }
